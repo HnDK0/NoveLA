@@ -238,6 +238,18 @@
     <string name="reader_paragraph_indent">Retrait de première ligne</string>
     <string name="reader_paragraph_first_letter_bold">Première lettre en gras</string>
     <string name="reader_sentence_splitting">Diviser les paragraphes en phrases</string>
+    <string name="reader_text_bold">Gras</string>
+    <string name="reader_text_italic">Italique</string>
+    <string name="reader_text_underline">Souligné</string>
+    <string name="reader_text_shadow">Ombre</string>
+    <string name="reader_text_smooth">Lissage</string>
+    <string name="reader_margins">Marges</string>
+    <string name="reader_margin_left">Gauche</string>
+    <string name="reader_margin_right">Droite</string>
+    <string name="reader_margin_top">Haut</string>
+    <string name="reader_margin_bottom">Bas</string>
+    <string name="reader_text_alignment">Alignement du texte</string>
+    <string name="reader_font_style">Style de police</string>
     <string name="reader_import_font">Importer une police</string>
     <string name="reader_fonts_imported">Importées</string>
     <string name="reader_delete_font">Supprimer la police</string>
@@ -259,6 +271,8 @@
     <string name="reader_background_preset_cocoa">Cacao</string>
     <string name="reader_background_preset_arctic">Arctique</string>
     <string name="reader_background_preset_midnight">Minuit</string>
+    <string name="reader_text_justify">Justifier le texte</string>
+    <string name="reader_text_hyphenation">Césure</string>
     <string name="translation_services">Services de traduction</string>
     <string name="gemini_api_key">Clé API Gemini</string>
     <string name="active_google_gemini_api">Actif : API Google Gemini</string>
@@ -297,6 +311,7 @@
     <string name="configuration">Configuration</string>
     <string name="done">Terminé</string>
     <string name="close">Fermer</string>
+    <string name="plugin_error_open">Ouvrir</string>
     <string name="no_directories_added_please_add_them_to_see_them_in_the_source_catalog_list">Aucun dossier ajouté, veuillez en ajouter pour les voir dans la liste du catalogue des sources</string>
     <string name="import_all_books">Importer tous les livres</string>
     <string name="auto_import_local_books">Importation automatique des livres locaux</string>
@@ -331,6 +346,7 @@
     <string name="notification_channel_name_import_epub">Importer un livre</string>
     <string name="notification_channel_name_restore_backup">Restaurer la sauvegarde</string>
     <string name="notification_channel_name_app_updates_checker">Vérificateur de mises à jour</string>
+    <string name="notification_channel_name_video_downloads_paused">Téléchargements vidéo en pause</string>
     <string name="new_app_version_available">Nouvelle version de l\'application disponible</string>
     <string name="backup_restored">Sauvegarde restaurée</string>
     <string name="keep_screen_on">Garder l\'écran allumé</string>
@@ -355,6 +371,7 @@
     <string name="single_tap_to_open_settings">Simple pression pour ouvrir le menu</string>
     <string name="source_name_local">Local EPUB/FB2</string>
     <string name="source_name_local_manga">Local CBZ</string>
+    <string name="source_not_found">Source introuvable</string>
 
     <string name="delete_novel">Supprimer le roman</string>
     <string name="delete_book_translations">Supprimer toutes les traductions de ce roman</string>
@@ -391,6 +408,7 @@
     <string name="enter_regex_pattern">Entrer le motif regex</string>
     <string name="enter_replacement_text">Entrer le texte de remplacement</string>
     <string name="invalid_regex_pattern">Motif regex invalide</string>
+    <string name="duplicate_regex_pattern">Ce motif existe déjà</string>
     <string name="save">Enregistrer</string>
     <string name="cancel_editing">Annuler la modification</string>
     <string name="go_back">Retour</string>
@@ -644,6 +662,8 @@
     <string name="migration_no_book_selected">Aucun livre sélectionné</string>
     <string name="migration_chapter_matching_not_ready">Correspondance des chapitres pas encore prête</string>
     <string name="migration_no_sources_with_books">Aucune source avec des livres</string>
+    <string name="migration_unknown_source">Source inconnue</string>
+    <string name="migration_unknown_source_hint">Plugin supprimé ou non installé</string>
     <string name="migration_searching_progress">%1$d sur %2$d : %3$s</string>
     <string name="migration_chapters_count">%1$d ch.</string>
     <string name="migration_source_with_chapters">%1$s (%2$d ch.)</string>
@@ -695,9 +715,11 @@
     <string name="installing">Installation en cours…</string>
     <string name="install">Installer</string>
     <string name="update">Mettre à jour</string>
+    <string name="update_all">Tout mettre à jour</string>
     <string name="retry">Réessayer</string>
     <string name="top">↑ Début</string>
     <string name="copy">Copier</string>
+    <string name="copied_to_clipboard">Copié dans le presse-papiers</string>
     <string name="paste">Coller</string>
     <string name="clear">Effacer</string>
     <string name="no_extensions_available">Aucune extension disponible</string>
@@ -846,6 +868,7 @@
     <string name="export_logs_description">Partager le fichier journal pour le dépannage</string>
     <string name="no_logs_available">Aucun journal disponible</string>
     <string name="about">À propos</string>
+    <string name="version_format">%1$s</string>
     <string name="github_repository">Dépôt GitHub</string>
     <string name="report_issue">Signaler un problème</string>
     <string name="report_issue_description">Créer un rapport de bug sur GitHub</string>
